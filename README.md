@@ -1,0 +1,2 @@
+# ServerMC
+servidor de mine
